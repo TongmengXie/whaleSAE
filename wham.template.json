@@ -1,0 +1,32 @@
+{
+  "model": "Project-CETI/wham",
+  "revision": null,
+  "hook": null,
+  "preprocessing": null,
+  "training_overlap": "unknown",
+  "sae_config": null,
+  "manifest": "manifest.csv",
+  "views": [
+    {
+      "file": "z1.npz",
+      "shape": null,
+      "dtype": null,
+      "sha256": null,
+      "seed": null
+    },
+    {
+      "file": "z2.npz",
+      "shape": null,
+      "dtype": null,
+      "sha256": null,
+      "seed": null
+    },
+    {
+      "file": "z3.npz",
+      "shape": null,
+      "dtype": null,
+      "sha256": null,
+      "seed": null
+    }
+  ]
+}

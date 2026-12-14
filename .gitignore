@@ -1,0 +1,13 @@
+.env
+.venv/
+.runtime/
+__pycache__/
+*.pyc
+*.log
+*.pt
+*.pth
+*.npz
+*.wav
+*.WAV
+assets/
+autointerp/
